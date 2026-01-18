@@ -75,7 +75,7 @@ const Login = () => {
           keyboardShouldPersistTaps="handled"
         >
           <Text style={styles.appTitle}>Auth App</Text>
-          <Text style={styles.title}>Welcome</Text>
+          <Text style={styles.title}>Welcome Back</Text>
 
           <CustomTextInput
             placeholder="Email"
@@ -165,6 +165,7 @@ const styles = StyleSheet.create({
     shadowRadius: 5,
     shadowOffset: { width: 0, height: 2 },
     elevation: 2,
+    color:'#000'
   },
   error: {
     color: '#ff4d4d',
