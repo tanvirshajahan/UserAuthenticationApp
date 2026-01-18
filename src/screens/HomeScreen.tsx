@@ -31,11 +31,6 @@ const Home = () => {
               buttonStyle={styles.logoutButton}
               onPress={logout}
             />
-            <CustomButton
-              title="Edit Profile"
-              buttonStyle={styles.editButton}
-              onPress={() => console.log('Edit profile clicked')}
-            />
           </View>
 
           {/* Stats / Insights */}
